@@ -1,0 +1,108 @@
+/* General page */
+body {
+    font-family: Arial, sans-serif;
+    background: #b8bbc0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #d8caca;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #5a7897;
+}
+
+/* Form inputs */
+input, button {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Generic button reset */
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Add Movie button */
+#add-movie-form button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+#add-movie-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Movie list */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    background-color: #fdfdfd;
+}
+
+li:nth-child(even) {
+    background-color: #eaf4ff;
+}
+
+/* Movie item layout */
+.movie-item {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* Movie details */
+.movie-details {
+    flex-grow: 1;
+    color: #34495e;
+    font-weight: bold;
+}
+
+/* Movie actions */
+.movie-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Edit button */
+.movie-actions button.edit {
+    background-color: #21ac41;
+    color: white;
+}
+
+.movie-actions button.edit:hover {
+    background-color: #218838;
+}
+
+/* Delete button */
+.movie-actions button.delete {
+    background-color: #a30e1d;
+    color: white;
+}
+
+.movie-actions button.delete:hover {
+    background-color: #c82333;
+}
